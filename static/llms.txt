@@ -1,0 +1,7 @@
+# Finansman Karşılaştırma Aracı
+
+> Ücretsiz, tarayıcıda çalışan hesaplama aracı: banka konut/taşıt kredisi ile Tasarruf Finansman Sistemi (TFS, "evim sistemi") arasındaki toplam maliyet farkını hesaplar. Kayıt gerekmez, veriler tarayıcıdan çıkmaz.
+
+## Sayfalar
+
+- [Kredi mi, tasarruf finansman mı? Hesaplama aracı](https://deferredfinance.cihat.dev/): hedef tutar, vade, kredi faizi, organizasyon ücreti ve teslimat ayına göre aylık ödeme, toplam faiz ve toplam maliyet karşılaştırması.
