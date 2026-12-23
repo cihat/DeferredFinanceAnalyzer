@@ -151,6 +151,8 @@
 <footer class="wrap foot">
 	<p><a href="https://cihat.dev">{t.footer.by}</a> · {t.footer.note}</p>
 	<p>
+		<a href="https://kredi.cihat.dev{lang === 'tr' ? '/' : '/en/'}">{lang === 'tr' ? 'Kredi hesaplama' : 'Loan calculator'}</a> ·
+		<a href="https://hesapla.cihat.dev{lang === 'tr' ? '/' : '/en/'}">{lang === 'tr' ? 'Diğer hesaplamalar' : 'More calculators'}</a> ·
 		<a href="https://github.com/cihat/DeferredFinanceAnalyzer">{t.footer.source}</a> ·
 		<a href={path(other)} hreflang={other} lang={other}>{t.switchLabel}</a>
 	</p>
