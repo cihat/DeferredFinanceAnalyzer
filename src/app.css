@@ -1,3 +1,117 @@
-@import 'tailwindcss';
-@plugin '@tailwindcss/forms';
-@plugin '@tailwindcss/typography';
+:root {
+	--bg: #f5f2ea;
+	--surface: #fbf9f4;
+	--raised: #ffffff;
+	--ink: #1d1b17;
+	--ink-2: #545049;
+	--ink-3: #857f74;
+	--line: rgb(29 27 23 / 0.1);
+	--line-strong: rgb(29 27 23 / 0.18);
+	--accent: #a3391f;
+	--accent-ink: #8c2f18;
+	--accent-soft: rgb(163 57 31 / 0.08);
+	--good: #2f6b4a;
+	--good-soft: rgb(47 107 74 / 0.1);
+	--shadow: 0 1px 2px rgb(29 27 23 / 0.04), 0 8px 24px rgb(29 27 23 / 0.05);
+	--sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+	--mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', monospace;
+	--ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+	color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--bg: #15140f;
+		--surface: #1c1b16;
+		--raised: #23221c;
+		--ink: #ece8de;
+		--ink-2: #b3ada2;
+		--ink-3: #8a8479;
+		--line: rgb(236 232 222 / 0.09);
+		--line-strong: rgb(236 232 222 / 0.16);
+		--accent: #e07a5c;
+		--accent-ink: #ec8f73;
+		--accent-soft: rgb(224 122 92 / 0.1);
+		--good: #7dbb96;
+		--good-soft: rgb(125 187 150 / 0.12);
+		--shadow: none;
+	}
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	-webkit-text-size-adjust: 100%;
+	scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+	*,
+	*::before,
+	*::after {
+		transition-duration: 0s !important;
+		animation-duration: 0s !important;
+	}
+}
+
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--ink);
+	font-family: var(--sans);
+	font-size: 16px;
+	line-height: 1.6;
+	-webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p {
+	margin: 0;
+}
+
+a {
+	color: inherit;
+}
+
+:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 2px;
+	border-radius: 4px;
+}
+
+.num {
+	font-family: var(--mono);
+	font-variant-numeric: tabular-nums;
+	letter-spacing: 0;
+}
+
+.wrap {
+	width: 100%;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 24px;
+}
+
+@media (min-width: 768px) {
+	.wrap {
+		padding: 0 32px;
+	}
+}
+
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}

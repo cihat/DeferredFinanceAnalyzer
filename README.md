@@ -2,7 +2,7 @@
 
 A modern, responsive web application built with SvelteKit and shadcn-svelte that helps users compare the total cost of traditional bank loans versus Tasarruf Finansman System (TFS).
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Cloudflare-orange?style=for-the-badge)](https://556c2047.deferredfinance.pages.dev)
+[Canlı: tasarruf.cihat.dev](https://tasarruf.cihat.dev) · [English](https://tasarruf.cihat.dev/en/)
 
 ![SvelteKit](https://img.shields.io/badge/SvelteKit-5.0-FF3E00?style=flat&logo=svelte&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -10,7 +10,7 @@ A modern, responsive web application built with SvelteKit and shadcn-svelte that
 
 ## 🌐 Live Demo
 
-**Production:** [https://944d2a53.deferredfinance.pages.dev](https://944d2a53.deferredfinance.pages.dev)
+**Production:** [https://tasarruf.cihat.dev](https://tasarruf.cihat.dev) (TR, default) and [/en/](https://tasarruf.cihat.dev/en/). Old hosts (deferredfinance.cihat.dev, finance.cihat.dev, deferredfinance.pages.dev) 301 to it.
 
 ## Features
 

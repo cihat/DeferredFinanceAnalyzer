@@ -1,7 +1,15 @@
-# Finansman Karşılaştırma Aracı
+# Kredi mi, tasarruf finansman mı? (Loan or TFS)
 
-> Ücretsiz, tarayıcıda çalışan hesaplama aracı: banka konut/taşıt kredisi ile Tasarruf Finansman Sistemi (TFS, "evim sistemi") arasındaki toplam maliyet farkını hesaplar. Kayıt gerekmez, veriler tarayıcıdan çıkmaz.
+> Ücretsiz, tarayıcıda çalışan hesaplama aracı. Banka konut/taşıt kredisi ile Tasarruf Finansman Sistemi (TFS, "evim sistemi") maliyetini bugünün parasıyla karşılaştırır: kredi taksitlerinin enflasyonla erimesi, teslimat ayına kadar artan ev/araç fiyatı ve beklerken ödenen kira dahil. Kayıt gerekmez, veriler tarayıcıdan çıkmaz.
 
 ## Sayfalar
 
-- [Kredi mi, tasarruf finansman mı? Hesaplama aracı](https://deferredfinance.cihat.dev/): hedef tutar, vade, kredi faizi, organizasyon ücreti ve teslimat ayına göre aylık ödeme, toplam faiz ve toplam maliyet karşılaştırması.
+- [Türkçe hesaplama aracı](https://tasarruf.cihat.dev/): fiyat, aylık enflasyon, aylık fiyat artışı, kredi faizi ve vadesi, TFS vadesi, organizasyon ücreti, teslimat ayı ve kira girilir; iki seçeneğin bugünkü değerle toplam maliyeti, aradaki fark ve TFS'nin öne geçtiği son teslimat ayı gösterilir.
+- [English calculator](https://tasarruf.cihat.dev/en/): same tool in English, for comparing a Turkish bank loan with a tasarruf finansman plan in today's money.
+
+## Yöntem
+
+- Her ödeme, ödendiği ayın enflasyonuyla bugüne indirilir: ödeme ÷ (1 + aylık enflasyon)^ay.
+- Kredi taksiti: P × r ÷ (1 − (1 + r)^−n).
+- TFS gerçek maliyet: organizasyon ücreti + taksitlerin bugünkü değeri + teslimattaki fiyat farkının bugünkü değeri + bekleme kirasının bugünkü değeri.
+- Sigorta, ekspertiz, dosya masrafı, vergi, kampanya ve peşinat şartları dahil değildir.

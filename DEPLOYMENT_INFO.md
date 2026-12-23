@@ -2,7 +2,7 @@
 
 ## Live Application
 
-**Latest Production URL:** https://944d2a53.deferredfinance.pages.dev
+**Production URL:** https://tasarruf.cihat.dev (custom domain on the `deferredfinance` Pages project; old hosts 301 here)
 
 **Previous Deployments:**
 - https://56c49e11.deferredfinance.pages.dev (v1.2.0 - monthly interest rate)

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://deferredfinance.cihat.dev/sitemap.xml
+Sitemap: https://tasarruf.cihat.dev/sitemap.xml
